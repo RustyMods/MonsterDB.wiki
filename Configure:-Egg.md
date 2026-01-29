@@ -39,6 +39,6 @@ name: string                        # Item display name
 description: string                 # Item description
 ```
 
-## How to make an item into an egg
+## Convert Item to Egg
 
 After you export the item YML file, change the FileType to `Egg` and add `EggGrow` field and all the subfields you are interested in manipulating. When MonsterDB loads, it will see that the file type is an Egg, and check if the item has the `EggGrow` component, if it does not, then it will automatically add the component, then update it with your configurations.
