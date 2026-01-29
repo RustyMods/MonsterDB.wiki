@@ -1,3 +1,5 @@
+Valheim has 2 types of AI, `AnimalAI` and `MonsterAI` which both inherit from `BaseAI`. The difference is that `MonsterAI` is for `Humanoids` which can attack, while `AnimalAI` are passive creatures.
+
 ## BaseAI
 
 `BaseAI` is the base class that defines all creature AI in Valheim.
